@@ -24,7 +24,7 @@ pub fn render(f: &mut Frame, app: &App) {
 
     // 1. Header
     let mode = if app.is_little_endian { "LITTLE-ENDIAN" } else { "BIG-ENDIAN" };
-    let header = Paragraph::new(format!(" RISC-V TUI | MODE: {} | TAB: Switch Pane | E: Swap Endian | ENTER: Push to Stack ", mode))
+    let header = Paragraph::new(format!(" RISC-V TUI | MODE: {} | TAB: Switch Pane | Z: Swap Endian | ENTER: Push to Stack ", mode))
         .block(Block::default().borders(Borders::ALL).title(" Status "));
     f.render_widget(header, chunks[0]);
 

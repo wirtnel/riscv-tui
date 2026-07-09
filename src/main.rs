@@ -33,7 +33,7 @@ fn main() -> Result<(), io::Error> {
                             ActivePane::History => ActivePane::Input,
                         };
                     }
-                    KeyCode::Char('e') | KeyCode::Char('E') => {
+                    KeyCode::Char('z') | KeyCode::Char('Z') => {
                         app.is_little_endian = !app.is_little_endian;
                         app.update_preview();
                     }
